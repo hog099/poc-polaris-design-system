@@ -3,6 +3,10 @@
 Monorepo containing UI components, icon library and design tokens.
 Yellow & black palette. Zero runtime dependencies. Built with React + TypeScript.
 
+![ Polaris Design System](.github/polaris-image.png)
+
+[![Polaris-DS / Getting Started - Docs ⋅ Storybook](https://img.shields.io/badge/Storybook-Polaris--DS-ffeb3b?style=for-the-badge&logo=storybook&logoColor=0a0a0a)](https://poc-polaris-design-system-docs.vercel.app/?path=/docs/polaris-ds-getting-started--docs)
+
 ## Packages
 
 | Package | Description |
