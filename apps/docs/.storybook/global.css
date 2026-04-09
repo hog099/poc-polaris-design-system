@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Boldonse&family=Inter:wght@400;500;600;700&display=swap');
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Story canvas background */
+.sb-show-main.sb-main-padded {
+  background-color: #141414;
+}
+
+/* Docs page background */
+.sbdocs-wrapper {
+  background-color: #141414 !important;
+}
+
+/* Base body inside stories */
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  color: #f5f5f5;
+  background-color: #141414;
+  margin: 0;
+}
+
+/* Headings use Boldonse */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Boldonse', cursive;
+  color: #f5f5f5;
+  letter-spacing: 0.01em;
+}
+
+/* Inline code */
+code, pre {
+  font-family: 'JetBrains Mono', 'Fira Code', monospace;
+}

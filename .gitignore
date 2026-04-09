@@ -1,0 +1,7 @@
+node_modules
+dist
+.turbo
+storybook-static
+
+# generated at build time — do not commit
+packages/icons/src/generated

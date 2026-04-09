@@ -1,0 +1,108 @@
+import { Meta } from "@storybook/blocks";
+
+<Meta title="Polaris-DS / Getting Started" />
+
+# Polaris-DS
+
+Design system built with React, TypeScript and zero runtime dependencies.
+Yellow & black palette. Fast. Composable.
+
+---
+
+## Installation
+
+```bash
+npm install @polarisds/components @polarisds/tokens @polarisds/icons
+```
+
+---
+
+## Usage
+
+### Components
+
+```tsx
+import { Button, Text, Card } from "@polarisds/components";
+
+export default function App() {
+  return (
+    <Card title="Hello Polaris" description="Getting started is easy.">
+      <Text variant="body">Use any component directly — no provider needed.</Text>
+      <Button variant="primary" style={{ marginTop: 16 }}>
+        Get started
+      </Button>
+    </Card>
+  );
+}
+```
+
+### Tokens
+
+```tsx
+import { colors, spacing, fontSizes, shadows } from "@polarisds/tokens";
+
+const styles = {
+  backgroundColor: colors.primary,       // #ffeb3b
+  padding:         spacing[4],           // 16px
+  fontSize:        fontSizes.md,         // 1rem
+  boxShadow:       shadows.md,
+};
+```
+
+### Icons
+
+```tsx
+import { StarIcon, HeartIcon, ArrowRightIcon } from "@polarisds/icons";
+
+<StarIcon style={{ width: 24, height: 24 }} />
+<HeartIcon style={{ color: "#ef4444", width: 24, height: 24 }} />
+<ArrowRightIcon style={{ width: 24, height: 24 }} />
+```
+
+---
+
+## Packages
+
+| Package | Description |
+|---|---|
+| `@polarisds/components` | React UI components — Text, Button, Card |
+| `@polarisds/icons` | SVG icon library, auto-generated from `icons.ts` |
+| `@polarisds/tokens` | Design tokens — colors, spacing, typography, breakpoints |
+
+---
+
+## Adding a new icon
+
+Open `packages/icons/src/icons.ts` and add an entry:
+
+```ts
+export const icons = {
+  // existing icons...
+  arrowRight: {
+    paths: [{ d: "M5 12h14M12 5l7 7-7 7" }],
+  },
+};
+```
+
+Then run:
+
+```bash
+npm run build
+```
+
+The component `ArrowRightIcon` is generated automatically.
+
+---
+
+## Adding a new component
+
+Create your component under `packages/components/src/components/MyComponent/` and export it from `packages/components/src/index.ts`.
+
+```
+packages/components/src/
+├── components/
+│   └── MyComponent/
+│       ├── MyComponent.tsx
+│       └── index.ts
+└── index.ts   ← export * from "./components/MyComponent"
+```

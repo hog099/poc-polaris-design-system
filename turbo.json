@@ -1,0 +1,19 @@
+{
+  "tasks": {
+    "@polarisds/icons#build": {
+      "cache": false
+    },
+    "dev": {
+      "cache": false,
+      "persistent": true,
+      "dependsOn": ["@polarisds/icons#build"]
+    },
+    "build": {
+      "outputs": ["dist/**", "storybook-static/**"],
+      "dependsOn": ["^build"]
+    },
+    "lint": {
+      "dependsOn": ["^lint"]
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "@polarisds/icons",
+  "version": "1.0.0",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "prebuild": "npm run generate:icons",
+    "build": "tsup src/index.ts --format esm,cjs --dts --treeshake",
+    "generate:icons": "tsx scripts/generateIcons.ts",
+    "dev": "tsup src/index.ts --format esm,cjs --dts --watch",
+    "lint": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@polarisds/tsconfig": "*",
+    "@types/react": "^18.0.0",
+    "ts-node": "^10.9.0",
+    "tsx": "^4.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.4.0"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0"
+  }
+}

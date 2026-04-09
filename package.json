@@ -1,0 +1,26 @@
+{
+  "name": "design-system",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "lint": "turbo lint",
+    "storybook": "turbo --filter=docs dev",
+    "build:storybook": "turbo --filter=docs build",
+    "clear": "rimraf .turbo node_modules"
+  },
+  "devDependencies": {
+    "turbo": "^2.0.6",
+    "rimraf": "^5.0.0",
+    "typescript": "^5.4.0",
+    "prettier": "^3.2.0"
+  },
+  "packageManager": "npm@10.8.0",
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

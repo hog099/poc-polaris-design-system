@@ -1,0 +1,60 @@
+[10:52:37.766] [INFO] Storybook upgrade - v10.3.5
+[10:52:37.770] [INFO] detect-projects-spinner-start: Detecting projects...
+[10:52:37.772] [DEBUG] Finding Storybook projects...
+[10:52:37.866] [DEBUG] Found 1 Storybook projects
+[10:52:37.922] [INFO] detect-projects-spinner: Detecting projects: 1 projects
+[10:52:37.923] [DEBUG] Getting Storybook data...
+[10:52:37.923] [DEBUG] Getting Storybook info...
+[10:52:38.096] [DEBUG] Loading main config...
+[10:52:38.096] [DEBUG] Getting stories paths...
+[10:52:38.281] [DEBUG] Getting package manager...
+[10:52:39.002] [DEBUG] Getting package.json info for C:/code/poc/chakraui-design-system/apps/docs/package.json...
+[10:52:39.002] [DEBUG] Getting Storybook version...
+[10:52:39.003] [DEBUG] Detecting CSF factory usage...
+[10:52:39.022] [DEBUG] C:/code/poc/chakraui-design-system/apps/docs/.storybook - Validating before version... 8.6.14
+[10:52:39.022] [DEBUG] C:/code/poc/chakraui-design-system/apps/docs/.storybook - Validating upgrade compatibility...
+[10:52:39.022] [DEBUG] C:/code/poc/chakraui-design-system/apps/docs/.storybook - Fetching NPM version information...
+[10:52:39.023] [DEBUG] Getting CLI versions from NPM for storybook...
+[10:52:39.023] [DEBUG] Executing command: npm info storybook version
+[10:52:39.048] [DEBUG] Getting CLI versions from NPM for storybook@next...
+[10:52:39.048] [DEBUG] Executing command: npm info storybook@next version
+[10:52:40.789] [DEBUG] C:/code/poc/chakraui-design-system/apps/docs/.storybook - Evaluating blockers...
+[10:52:40.858] [DEBUG] Getting installed version for @storybook/experimental-addon-test...
+[10:52:40.859] [DEBUG] Executing command: npm ls --json --depth=99 2>NUL
+[10:52:41.842] [DEBUG] Executing command: npm ls --json --depth=0 2>NUL
+[10:52:42.600] [DEBUG] Error finding installations for @storybook/experimental-addon-test: ExecaError: Command failed with exit code 1: npm.cmd ls --json "--depth=0" "2>NUL"
+
+npm error code EINVALIDTAGNAME
+npm error Invalid tag name "2>NUL" of package "2>NUL": Tags may not have any characters that encodeURIComponent encodes.
+npm error A complete log of this run can be found in: C:\Users\olive\AppData\Local\npm-cache\_logs\2026-04-09T13_52_42_093Z-debug-0.log
+
+{
+  "error": {
+    "code": "EINVALIDTAGNAME",
+    "summary": "Invalid tag name \"2>NUL\" of package \"2>NUL\": Tags may not have any characters that encodeURIComponent encodes.",
+    "detail": ""
+  }
+}
+[10:52:42.600] [DEBUG] No installations found for @storybook/experimental-addon-test
+[10:52:42.600] [INFO] detect-projects-spinner-stop: 1 project detected
+[10:52:42.601] [DEBUG] Found 1 valid projects and 0 error projects
+[10:52:42.601] [INFO] Upgrading from [1m8.6.14[22m to [1m10.3.5[22m
+[10:52:42.605] [ERROR] Blockers detected
+
+Storybook has found potential blockers that need to be resolved before upgrading:
+
+[33mMajor Version Gap Detected[39m
+
+Your Storybook version (v8.6.14) is more than one major version behind the target release (v10.3.5). Please upgrade one major version at a time.
+
+You can upgrade to version 9 by running:
+[36mnpx storybook@9 upgrade[39m
+
+Affected projects: C:/code/poc/chakraui-design-system/apps/docs/.storybook
+
+More information: https://storybook.js.org/docs/9/migration-guide?ref=upgrade
+
+---
+
+After addressing this, you can try running the upgrade command again. You can also rerun the upgrade command with the [36m--force[39m flag to skip the blocker check and to proceed with the upgrade.
+[10:52:42.616] [INFO] Storybook collects completely anonymous usage telemetry. We use it to shape Storybook's roadmap and prioritize features. You can learn more, including how to opt out, at https://storybook.js.org/telemetry
